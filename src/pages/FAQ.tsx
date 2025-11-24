@@ -1,5 +1,4 @@
-
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import { ChevronDown, ChevronUp, HelpCircle } from 'lucide-react';

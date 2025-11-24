@@ -1,12 +1,10 @@
-
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
-import { ShieldCheck, Globe, Clock, Building2, Briefcase, Users, FileSignature, ArrowRight, Calendar, CheckCircle, MessageCircle, MapPin, Phone, Mail, Award, Star, Quote } from 'lucide-react';
+import { Globe, Clock, Building2, Briefcase, Users, FileSignature, ArrowRight, Calendar, MessageCircle, MapPin, Phone, Mail, Award, Star, Quote } from 'lucide-react';
 import SEO from '../components/SEO';
 
 const Home = () => {
-  const { t, dir } = useI18n();
+  const { t } = useI18n();
 
   const getIcon = (name: string) => {
     switch (name) {

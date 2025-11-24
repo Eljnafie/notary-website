@@ -1,5 +1,4 @@
-
-import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect, type ReactNode } from 'react';
 import type { Translations, Language } from '../types';
 import { RESOURCES } from '../constants';
 
@@ -13,7 +12,7 @@ interface I18nContextProps {
 const I18nContext = createContext<I18nContextProps | undefined>(undefined);
 
 export const I18nProvider = ({ children }: { children: ReactNode }) => {
-  const [language, setLanguageState] = useState<Language>('fr'); // Default to French as it's common for Morocco business
+  const [language, setLanguageState] = useState<Language>('fr'); // Default to French
 
   // Determine direction based on language
   const dir = language === 'ar' ? 'rtl' : 'ltr';

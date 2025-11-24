@@ -1,5 +1,3 @@
-
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import { Building2, Briefcase, Users, Globe2, FileSignature, ArrowRight } from 'lucide-react';
@@ -20,7 +18,7 @@ const Services = () => {
 
   return (
     <div className="bg-slate-50 min-h-screen">
-       <SEO title={t.nav.services} description="Expert notary services in Rabat, Morocco." />
+       <SEO title={t.nav.services} description="Expert notary services in Tetouan, Morocco." />
 
        {/* Header */}
        <div className="bg-navy-900 text-white py-16">

@@ -1,5 +1,4 @@
-
-import React, { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { useI18n } from '../services/i18nContext';
 import type { Language } from '../types';
 import { Globe, ChevronDown } from 'lucide-react';

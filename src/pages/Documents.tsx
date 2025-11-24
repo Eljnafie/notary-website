@@ -1,5 +1,4 @@
-
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import { FileText, CheckCircle2, ChevronDown, ChevronUp, Building2, Briefcase, Users, Globe, FileSignature, MessageCircle, ArrowRight, Info } from 'lucide-react';
@@ -134,7 +133,7 @@ const Documents = () => {
                         If you have a complex case or don't see your specific situation listed, please contact us directly.
                     </p>
                     <a 
-                        href="https://wa.me/212537000000" 
+                        href="https://wa.me/212707737373" 
                         target="_blank" 
                         rel="noreferrer"
                         className="flex items-center justify-center w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-md transition shadow-md"
@@ -162,7 +161,7 @@ const Documents = () => {
                     {t.documents.cta.button}
                 </Link>
                 <a 
-                    href="https://wa.me/212537000000" 
+                    href="https://wa.me/212707737373" 
                     target="_blank" 
                     rel="noreferrer"
                     className="inline-flex items-center justify-center bg-transparent border-2 border-white text-white font-bold py-4 px-10 rounded-md hover:bg-white hover:text-navy-900 transition"

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useI18n } from '../services/i18nContext';
-import { Calendar, Clock, CheckCircle, ChevronRight, ChevronLeft, User } from 'lucide-react';
+import { Calendar, Clock, CheckCircle, ChevronRight, User } from 'lucide-react';
 
 type BookingStep = 1 | 2 | 3 | 4;
 

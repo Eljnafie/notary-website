@@ -1,5 +1,4 @@
-
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useI18n } from '../services/i18nContext';
 
 interface SEOProps {

@@ -1,6 +1,5 @@
-import React from 'react';
 import { useI18n } from '../services/i18nContext';
-import { MapPin, Phone, Mail } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 
 const Footer = () => {
   const { t } = useI18n();
@@ -38,8 +37,11 @@ const Footer = () => {
           {/* Column 3: Hours */}
           <div className="space-y-4">
             <h4 className="text-lg font-bold text-white mb-4">{t.nav.bookAppointment}</h4>
-            <p className="text-slate-400">{t.contact.hours}</p>
-            <div className="pt-2">
+            <div className="flex items-start space-x-3 rtl:space-x-reverse">
+                <Clock className="h-5 w-5 text-gold-500 mt-1 shrink-0" />
+                <p className="text-slate-400">{t.contact.hours}</p>
+            </div>
+            <div className="pt-4">
                 <span className="inline-block bg-slate-800 px-4 py-2 rounded text-xs text-gold-400 border border-slate-700">
                     License No. 32.09
                 </span>

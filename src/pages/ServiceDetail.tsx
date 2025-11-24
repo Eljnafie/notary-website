@@ -1,5 +1,3 @@
-
-import React from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import { CheckCircle, ArrowRight, Building2, Briefcase, Users, Globe2, FileSignature, Phone } from 'lucide-react';
@@ -117,7 +115,7 @@ const ServiceDetail = () => {
                     <p className="text-slate-300 text-sm mb-6">
                         Our experts are available to answer your questions about {service.title.toLowerCase()}.
                     </p>
-                    <a href="tel:+212537000000" className="block w-full bg-white/10 hover:bg-white/20 text-center py-3 rounded border border-white/20 transition">
+                    <a href="tel:+212539998299" className="block w-full bg-white/10 hover:bg-white/20 text-center py-3 rounded border border-white/20 transition">
                         Call Us Now
                     </a>
                 </div>

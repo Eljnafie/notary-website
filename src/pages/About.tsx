@@ -1,12 +1,10 @@
-
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import SEO from '../components/SEO';
-import { ShieldCheck, Award, Briefcase, Users, Building2, Globe, ArrowRight, Phone, MessageCircle, Mail } from 'lucide-react';
+import { ShieldCheck, Award, Briefcase, Users, Building2, Globe, ArrowRight, MessageCircle } from 'lucide-react';
 
 const About = () => {
-  const { t, dir } = useI18n();
+  const { t } = useI18n();
 
   return (
     <div className="bg-white">
@@ -159,26 +157,6 @@ const About = () => {
             </div>
         </div>
       </section>
-
-      {/* 6️⃣ Contact / Footer Shortcut */}
-      <section className="bg-slate-100 border-t border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-                <div className="flex flex-wrap justify-center md:justify-start gap-8">
-                    <div className="flex items-center text-navy-800 font-medium">
-                        <Phone className="w-5 h-5 text-gold-600 mr-2 rtl:ml-2 rtl:mr-0" /> <span dir="ltr">{t.contact.phone}</span>
-                    </div>
-                    <div className="flex items-center text-navy-800 font-medium">
-                        <Mail className="w-5 h-5 text-gold-600 mr-2 rtl:ml-2 rtl:mr-0" /> {t.contact.email}
-                    </div>
-                </div>
-                 <Link to="/contact" className="text-sm font-bold text-gold-600 hover:text-navy-900 flex items-center">
-                    Full Contact Details <ArrowRight className="w-4 h-4 ml-1 rtl:mr-1 rtl:ml-0 rtl:rotate-180" />
-                 </Link>
-            </div>
-        </div>
-      </section>
-
     </div>
   );
 };

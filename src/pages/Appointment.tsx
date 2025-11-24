@@ -1,4 +1,3 @@
-import React from 'react';
 import { useI18n } from '../services/i18nContext';
 import BookingWizard from '../components/BookingWizard';
 

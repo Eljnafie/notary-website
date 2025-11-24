@@ -1,5 +1,4 @@
-
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useI18n } from '../services/i18nContext';
 import LanguageSwitcher from './LanguageSwitcher';
@@ -46,7 +45,7 @@ const Navbar = () => {
                   <Scale className="h-6 w-6 text-white" />
               </div>
               <div>
-                <span className="block text-lg md:text-xl font-serif font-bold tracking-wide leading-tight">EL JAYIDI</span>
+                <span className="block text-lg md:text-xl font-serif font-bold tracking-wide leading-tight">Moad El Jayidi Notaire</span>
                 <span className="block text-[10px] text-gold-400 uppercase tracking-[0.2em] opacity-90">Notaire</span>
               </div>
             </Link>
@@ -80,7 +79,6 @@ const Navbar = () => {
 
             {/* Mobile Menu Button */}
             <div className="lg:hidden flex items-center gap-4">
-               {/* Show simplified language switcher on mobile bar if needed, or keep inside menu */}
                <button onClick={toggleMenu} className="text-slate-300 hover:text-white p-2 focus:outline-none">
                 <Menu className="h-8 w-8" />
               </button>
